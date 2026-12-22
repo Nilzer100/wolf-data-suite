@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Técnica: Cómo limpiar y consolidar archivos Excel y CSV pesados | webexcelente.com</title>
+    <meta name="description" content="Aprende buenas prácticas para limpiar, depurar duplicados, evitar errores de codificación y consolidar hojas de cálculo Excel (.xlsx) y CSV sin saturar tu computadora.">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3521567153962789" crossorigin="anonymous"></script>
+    <style>
+        body { background-color: #f8fafc; color: #1e293b; font-family: system-ui, -apple-system, sans-serif; margin: 0; padding: 0; line-height: 1.8; }
+        header { background: #ffffff; border-bottom: 1px solid #e2e8f0; padding: 15px 20px; }
+        nav { max-width: 900px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; }
+        nav a { color: #475569; text-decoration: none; font-weight: 600; font-size: 14px; }
+        nav a:hover, nav a.active { color: #2563eb; }
+        .container { max-width: 850px; margin: 30px auto; background: #ffffff; padding: 40px; border-radius: 12px; border: 1px solid #e2e8f0; box-shadow: 0 4px 12px rgba(0,0,0,0.03); }
+        h1 { color: #0f172a; font-size: 28px; margin-top: 0; line-height: 1.3; }
+        h2 { color: #1d4ed8; font-size: 20px; margin-top: 30px; }
+        .cta { display: inline-block; background: #2563eb; color: #ffffff; padding: 12px 22px; border-radius: 8px; text-decoration: none; font-weight: 600; margin-top: 15px; }
+        .cta:hover { background: #1d4ed8; }
+        footer { text-align: center; padding: 25px; color: #64748b; font-size: 13px; border-top: 1px solid #e2e8f0; background: #ffffff; margin-top: 40px; }
+        footer a { color: #475569; text-decoration: none; margin: 0 8px; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Herramienta (WOLF Data Suite)</a>
+            <a href="guia-excel.html" class="active">Guía Excel y CSV</a>
+            <a href="guia-pdf.html">Guía PDF Seguro</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="privacidad.html">Privacidad</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Guía Técnica: Cómo limpiar, comparar y consolidar archivos Excel y CSV sin errores</h1>
+        <p>Trabajar con bases de datos exportadas desde sistemas contables, plataformas de salud, CRM o tiendas virtuales suele presentar un problema recurrente: archivos desordenados con decenas de miles de filas, registros duplicados, espacios invisibles y columnas innecesarias que hacen que Excel tradicional se vuelva lento o se cierre inesperadamente.</p>
+
+        <h2>1. ¿Por qué fallan los archivos Excel y CSV al procesarlos?</h2>
+        <p>Antes de analizar cualquier reporte o subirlo a un dashboard, conviene entender los tres errores más frecuentes en los datos crudos:</p>
+        <ul>
+            <li><strong>Registros duplicados y espacios fantasma:</strong> Un código de cliente o documento con un espacio al final (por ejemplo, <code>"12345678 "</code>) es interpretado por las fórmulas como un valor distinto a <code>"12345678"</code>, generando descuadres en los conteos.</li>
+            <li><strong>Columnas vacías o basura visual:</strong> Muchos sistemas exportan celdas combinadas, bordes pesados y decenas de columnas en blanco que multiplican el peso del archivo <code>.xlsx</code> sin aportar información útil.</li>
+            <li><strong>Conflictos de codificación en CSV:</strong> Cuando un archivo CSV se guarda en formato ANSI en lugar de UTF-8, las tildes y la letra "ñ" se transforman en símbolos ilegibles.</li>
+        </ul>
+
+        <h2>2. Flujo recomendado para depurar una base de datos</h2>
+        <p>Para garantizar reportes confiables en el menor tiempo posible, aplica esta secuencia de limpieza antes de generar gráficos o tablas dinámicas:</p>
+        <ol>
+            <li><strong>Respaldo del archivo original:</strong> Nunca sobrescribas la exportación original; trabaja siempre sobre una copia para poder auditar cambios si es necesario.</li>
+            <li><strong>Estandarización de encabezados:</strong> Verifica que la primera fila contenga nombres de columna claros, sin saltos de línea ni celdas combinadas.</li>
+            <li><strong>Eliminación de duplicados y filas vacías:</strong> Filtra los registros repetidos usando una clave única (como número de documento, ID de transacción o código de producto).</li>
+            <li><strong>Consolidación de reportes mensuales:</strong> Si tienes varios archivos con la misma estructura (por ejemplo, enero, febrero y marzo), unifícalos en una sola hoja maestra en lugar de copiar y pegar manualmente.</li>
+        </ol>
+
+        <h2>3. Ventajas de procesar hojas de cálculo desde el navegador</h2>
+        <p>Utilizar herramientas basadas en JavaScript moderno directamente en el navegador permite leer, comparar y limpiar archivos <code>.xlsx</code> y <code>.csv</code> en cuestión de segundos sin depender de macros complejas ni exponer información sensible en servidores externos. Al ejecutarse de forma local, tu equipo mantiene el control total de los datos durante todo el proceso.</p>
+
+        <a href="index.html" class="cta">Abrir el Procesador de Excel y CSV</a>
+    </main>
+
+    <footer>
+        &copy; 2026 webexcelente.com - WOLF Data Suite | 
+        <a href="nosotros.html">Nosotros</a> · 
+        <a href="contacto.html">Contacto</a> · 
+        <a href="privacidad.html">Privacidad y Términos</a>
+    </footer>
+</body>
+</html>
